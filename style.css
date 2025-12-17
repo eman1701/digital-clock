@@ -1,0 +1,10 @@
+.clock{
+    text-align: center;
+    color:red;
+    background-color: pink;
+    padding: 5%;
+    display: flex;
+    border-radius: 150px;
+    border: 10px hotpink dotted;
+    font-size: 100px;
+}
